@@ -1,0 +1,4 @@
+interface:
+  display_name: "知识卡片生成器"
+  short_description: "把文章或本地 Markdown/TXT 转成 5~8 张原子化知识卡片，含标题、核心知识、解释与例子或自测题"
+  default_prompt: "使用 $make-knowledge-cards 把我提供的文章转成知识卡片：只提取真正重要的知识点，一张卡只讲一件事，去掉重复内容，不要编造原文没有的信息；信息不足时按实际数量输出，不要凑数。"
